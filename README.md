@@ -8,5 +8,16 @@ Mountain lover at heart, oceanographer by passion, and proud glider mom by day (
 * :de: Currently based in Hamburg! Come say hi!
 * :email: Email me at chiara.monforte@uni-hamburg.de
 
-## GitHub stats
-[![Chiara's GitHub stats](https://github-readme-stats.vercel.app/api?username=MOchiara)](https://github.com/MOchiara/github-readme-stats)
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MOchiara&theme=default&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MOchiara&show_icons=true&hide_border=false" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOchiara&layout=compact&hide_border=false" alt="Top Languages" />
+</p>
